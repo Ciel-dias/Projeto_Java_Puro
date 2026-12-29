@@ -1,6 +1,7 @@
-# Explorando Padrões de Projetos na Prática com Java
+# Projeto Java Puro
 
-Repositório com as implementações dos padrões de projeto explorados no Lab "Explorando Padrões de Projetos na Prática com Java". Especificamente, este projeto explorou alguns padrões usando Java puro:
-- Singleton
-- Strategy
-- Facade
+Projeto de estudo em Java puro, para praticar fundamentos da linguagem e orientação a objetos.
+
+## Autor
+
+Maciel Alves — projeto de estudo
